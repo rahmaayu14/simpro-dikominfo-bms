@@ -144,7 +144,7 @@
         .footer {
             display: flex;
             justify-content: space-between;
-            align-items: flex-end;
+            align-items: flex-start;
             margin-top: 40px;
             padding: 0 60px;
         }
@@ -174,6 +174,17 @@
         .signature-section .title-position {
             font-size: 12px;
             color: #4a5568;
+        }
+        
+        .signature-section .nip-box {
+            margin-top: 70px;
+            padding-top: 8px;
+            border-top: 1px solid #718096;
+            display: block;
+            font-size: 14px;
+            color: #4a5568;
+            min-width: 150px;
+            text-align: left;
         }
         
         .print-button {
@@ -255,6 +266,7 @@
             <div class="signature-section">
                 <div class="name">Kepala Dinas Kominfo</div>
                 <div class="title-position">Kabupaten Banyumas</div>
+                <div class="nip-box">NIP.</div>
             </div>
         </div>
     </div>
